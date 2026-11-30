@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.7.2
+rdkit==2024.9.6
+torch-geometric==2.7.0
+joblib==1.5.2
+matplotlib==3.10.7

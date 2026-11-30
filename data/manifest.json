@@ -1,0 +1,50 @@
+{
+  "cocrystal_dataset.csv": {
+    "bytes": 282964,
+    "sha256": "5a7e4a799a881f0e3d19c1de073989ebd416052cf8c6393b1bdd1847f040785a"
+  },
+  "external_validation.csv": {
+    "bytes": 19597,
+    "sha256": "905f710d7d6115e4c46505b53e602bfbf0ba9a584ed9c1dc8e82f6973ffb220e"
+  },
+  "splits/API/fold_1.csv": {
+    "bytes": 162834,
+    "sha256": "8a528456c220f22214e4d069e895bdaa7928ac7f11a17b5d3296748639d6075b"
+  },
+  "splits/API/fold_2.csv": {
+    "bytes": 162836,
+    "sha256": "b4d7d9fede8526350fad65b407ee889f2127f888713013bfc5ee9a162467f019"
+  },
+  "splits/API/fold_3.csv": {
+    "bytes": 162836,
+    "sha256": "4a273a477ceff3bb68f3e3b323d6410e8a441a5cd419a5226d3f7ee34adccae7"
+  },
+  "splits/API/fold_4.csv": {
+    "bytes": 162836,
+    "sha256": "ef7438844e5ed9579a0e60a40d6336c494c993613666441a50c332bc7bc88b76"
+  },
+  "splits/API/fold_5.csv": {
+    "bytes": 162836,
+    "sha256": "4b475e8def3176340a179d011699e620469112e8f241cd62483f57d584e80d6b"
+  },
+  "splits/random/fold_1.csv": {
+    "bytes": 162834,
+    "sha256": "acedcc6361e4122d2870df1f85fe1a7de2864058f46bf57636bcbe6d0efa0e64"
+  },
+  "splits/random/fold_2.csv": {
+    "bytes": 162836,
+    "sha256": "d2a920d5eb94b416b801c06732199ba05786894586cb5744c3cf4c56dc792c09"
+  },
+  "splits/random/fold_3.csv": {
+    "bytes": 162836,
+    "sha256": "98d2b680b957023b62b952b7d6b4ae91e5fd661bd139339bba1c9a44b083aecf"
+  },
+  "splits/random/fold_4.csv": {
+    "bytes": 162836,
+    "sha256": "96a0e26c4b881ea17859b83efe6f52522642292e501cbca20dc225d066c89249"
+  },
+  "splits/random/fold_5.csv": {
+    "bytes": 162836,
+    "sha256": "3a2326c227c65d9c6e447fd127baec159930a162fc2fbc8747b668059d01862d"
+  }
+}

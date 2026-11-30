@@ -1,0 +1,10 @@
+{
+  "source_url": "https://zenodo.org/records/22648301/files/BigSolDBv2.2.csv?download=1",
+  "paper_doi": "10.1038/s41597-025-05559-8",
+  "raw_sha256": "6b63f86601369f92530bedf6b93c3fb92a2731390b28a0aabf55ad005acba401",
+  "raw_md5": "a1e12ae9575319ac4f89fea6a63a6422",
+  "clean_sha256": "34290d9b4daffffcc443d2f6474d2f57e89895c10b6dbf87252a5f813875c748",
+  "clean_rows": 111905,
+  "clean_solutes": 1424,
+  "clean_solvents": 72
+}

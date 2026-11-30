@@ -1,0 +1,19 @@
+# Runtime and third-party assets
+.cache/
+.envs/
+runs/
+outputs/
+predictions.csv
+*.log
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.part
+*.egg-info/
+build/
+dist/
+# Keep the five released checkpoints and pretrained AFP tracked.
+data/pretraining/
+baselines/checks/
+baselines/locks/

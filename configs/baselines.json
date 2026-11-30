@@ -1,0 +1,492 @@
+{
+  "RF": {
+    "parameters": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 100,
+      "n_jobs": 4,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "preprocessing": "No scaling",
+    "seed": 42,
+    "threads": 4,
+    "versions": {
+      "python": "3.11.18",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "rdkit": "2024.9.6",
+      "lightgbm": "4.6.0",
+      "xgboost": "3.0.5",
+      "joblib": "1.5.2"
+    }
+  },
+  "SVR": {
+    "parameters": {
+      "C": 1.0,
+      "cache_size": 200,
+      "coef0": 0.0,
+      "degree": 3,
+      "epsilon": 0.1,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "preprocessing": "Only numeric 2 columns standardized on fold train",
+    "seed": 42,
+    "threads": 4,
+    "versions": {
+      "python": "3.11.18",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "rdkit": "2024.9.6",
+      "lightgbm": "4.6.0",
+      "xgboost": "3.0.5",
+      "joblib": "1.5.2"
+    }
+  },
+  "GBRT": {
+    "parameters": {
+      "alpha": 0.9,
+      "ccp_alpha": 0.0,
+      "criterion": "friedman_mse",
+      "init": null,
+      "learning_rate": 0.1,
+      "loss": "squared_error",
+      "max_depth": 3,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 100,
+      "n_iter_no_change": null,
+      "random_state": 42,
+      "subsample": 1.0,
+      "tol": 0.0001,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "preprocessing": "No scaling",
+    "seed": 42,
+    "threads": 4,
+    "versions": {
+      "python": "3.11.18",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "rdkit": "2024.9.6",
+      "lightgbm": "4.6.0",
+      "xgboost": "3.0.5",
+      "joblib": "1.5.2"
+    }
+  },
+  "XGB": {
+    "parameters": {
+      "objective": "reg:squarederror",
+      "base_score": null,
+      "booster": null,
+      "callbacks": null,
+      "colsample_bylevel": null,
+      "colsample_bynode": null,
+      "colsample_bytree": null,
+      "device": "cpu",
+      "early_stopping_rounds": null,
+      "enable_categorical": false,
+      "eval_metric": null,
+      "feature_types": null,
+      "feature_weights": null,
+      "gamma": null,
+      "grow_policy": null,
+      "importance_type": null,
+      "interaction_constraints": null,
+      "learning_rate": null,
+      "max_bin": null,
+      "max_cat_threshold": null,
+      "max_cat_to_onehot": null,
+      "max_delta_step": null,
+      "max_depth": null,
+      "max_leaves": null,
+      "min_child_weight": null,
+      "missing": null,
+      "monotone_constraints": null,
+      "multi_strategy": null,
+      "n_estimators": null,
+      "n_jobs": 4,
+      "num_parallel_tree": null,
+      "random_state": 42,
+      "reg_alpha": null,
+      "reg_lambda": null,
+      "sampling_method": null,
+      "scale_pos_weight": null,
+      "subsample": null,
+      "tree_method": null,
+      "validate_parameters": null,
+      "verbosity": null
+    },
+    "preprocessing": "No scaling",
+    "seed": 42,
+    "threads": 4,
+    "versions": {
+      "python": "3.11.18",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "rdkit": "2024.9.6",
+      "lightgbm": "4.6.0",
+      "xgboost": "3.0.5",
+      "joblib": "1.5.2"
+    }
+  },
+  "LGBM": {
+    "parameters": {
+      "boosting_type": "gbdt",
+      "class_weight": null,
+      "colsample_bytree": 1.0,
+      "importance_type": "split",
+      "learning_rate": 0.1,
+      "max_depth": -1,
+      "min_child_samples": 20,
+      "min_child_weight": 0.001,
+      "min_split_gain": 0.0,
+      "n_estimators": 100,
+      "n_jobs": 4,
+      "num_leaves": 31,
+      "objective": null,
+      "random_state": 42,
+      "reg_alpha": 0.0,
+      "reg_lambda": 0.0,
+      "subsample": 1.0,
+      "subsample_for_bin": 200000,
+      "subsample_freq": 0,
+      "verbosity": -1
+    },
+    "preprocessing": "No scaling",
+    "seed": 42,
+    "threads": 4,
+    "versions": {
+      "python": "3.11.18",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "rdkit": "2024.9.6",
+      "lightgbm": "4.6.0",
+      "xgboost": "3.0.5",
+      "joblib": "1.5.2"
+    }
+  },
+  "GCN": {
+    "architecture": {
+      "node_dim": 177,
+      "edge_dim": 30,
+      "hidden_dim": 64,
+      "graph_layers": 3,
+      "graph_output": 64,
+      "attention_heads": 4,
+      "AFP_readout_timesteps": 2,
+      "dropout": 0.2,
+      "shared_AB_encoder": true,
+      "pooling": "mean for GT/GIN/GCN/GAT; native attentive readout for AFP",
+      "solvent_branch": [
+        2048,
+        128,
+        64
+      ],
+      "numeric_dim": 2,
+      "numeric_encoding": "train-only StandardScaler; direct concatenation",
+      "fusion_dim": 194,
+      "prediction_head": [
+        194,
+        64,
+        1
+      ]
+    },
+    "training": {
+      "loss": "MSE",
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "max_epochs": 500,
+      "patience": 50,
+      "min_delta": 0.0,
+      "target_standardized": false,
+      "selection": "lowest validation RMSE",
+      "deterministic_algorithms": "enabled, warn_only=True",
+      "seeds": {
+        "1": 43,
+        "2": 44,
+        "3": 45,
+        "4": 46,
+        "5": 47
+      }
+    },
+    "CPU_threads": 2,
+    "bond_features_used": false,
+    "versions": {
+      "torch": "2.7.1+cu126",
+      "torch-geometric": "2.7.0",
+      "rdkit": "2024.9.6",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2"
+    }
+  },
+  "GIN": {
+    "architecture": {
+      "node_dim": 177,
+      "edge_dim": 30,
+      "hidden_dim": 64,
+      "graph_layers": 3,
+      "graph_output": 64,
+      "attention_heads": 4,
+      "AFP_readout_timesteps": 2,
+      "dropout": 0.2,
+      "shared_AB_encoder": true,
+      "pooling": "mean for GT/GIN/GCN/GAT; native attentive readout for AFP",
+      "solvent_branch": [
+        2048,
+        128,
+        64
+      ],
+      "numeric_dim": 2,
+      "numeric_encoding": "train-only StandardScaler; direct concatenation",
+      "fusion_dim": 194,
+      "prediction_head": [
+        194,
+        64,
+        1
+      ]
+    },
+    "training": {
+      "loss": "MSE",
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "max_epochs": 500,
+      "patience": 50,
+      "min_delta": 0.0,
+      "target_standardized": false,
+      "selection": "lowest validation RMSE",
+      "deterministic_algorithms": "enabled, warn_only=True",
+      "seeds": {
+        "1": 43,
+        "2": 44,
+        "3": 45,
+        "4": 46,
+        "5": 47
+      }
+    },
+    "CPU_threads": 2,
+    "bond_features_used": false,
+    "versions": {
+      "torch": "2.7.1+cu126",
+      "torch-geometric": "2.7.0",
+      "rdkit": "2024.9.6",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2"
+    }
+  },
+  "GAT": {
+    "architecture": {
+      "node_dim": 177,
+      "edge_dim": 30,
+      "hidden_dim": 64,
+      "graph_layers": 3,
+      "graph_output": 64,
+      "attention_heads": 4,
+      "AFP_readout_timesteps": 2,
+      "dropout": 0.2,
+      "shared_AB_encoder": true,
+      "pooling": "mean for GT/GIN/GCN/GAT; native attentive readout for AFP",
+      "solvent_branch": [
+        2048,
+        128,
+        64
+      ],
+      "numeric_dim": 2,
+      "numeric_encoding": "train-only StandardScaler; direct concatenation",
+      "fusion_dim": 194,
+      "prediction_head": [
+        194,
+        64,
+        1
+      ]
+    },
+    "training": {
+      "loss": "MSE",
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "max_epochs": 500,
+      "patience": 50,
+      "min_delta": 0.0,
+      "target_standardized": false,
+      "selection": "lowest validation RMSE",
+      "deterministic_algorithms": "enabled, warn_only=True",
+      "seeds": {
+        "1": 43,
+        "2": 44,
+        "3": 45,
+        "4": 46,
+        "5": 47
+      }
+    },
+    "CPU_threads": 2,
+    "bond_features_used": true,
+    "versions": {
+      "torch": "2.7.1+cu126",
+      "torch-geometric": "2.7.0",
+      "rdkit": "2024.9.6",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2"
+    }
+  },
+  "GT": {
+    "architecture": {
+      "node_dim": 177,
+      "edge_dim": 30,
+      "hidden_dim": 64,
+      "graph_layers": 3,
+      "graph_output": 64,
+      "attention_heads": 4,
+      "AFP_readout_timesteps": 2,
+      "dropout": 0.2,
+      "shared_AB_encoder": true,
+      "pooling": "mean for GT/GIN/GCN/GAT; native attentive readout for AFP",
+      "solvent_branch": [
+        2048,
+        128,
+        64
+      ],
+      "numeric_dim": 2,
+      "numeric_encoding": "train-only StandardScaler; direct concatenation",
+      "fusion_dim": 194,
+      "prediction_head": [
+        194,
+        64,
+        1
+      ]
+    },
+    "training": {
+      "loss": "MSE",
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "max_epochs": 500,
+      "patience": 50,
+      "min_delta": 0.0,
+      "target_standardized": false,
+      "selection": "lowest validation RMSE",
+      "deterministic_algorithms": "enabled, warn_only=True",
+      "seeds": {
+        "1": 43,
+        "2": 44,
+        "3": 45,
+        "4": 46,
+        "5": 47
+      }
+    },
+    "CPU_threads": 2,
+    "bond_features_used": true,
+    "versions": {
+      "torch": "2.7.1+cu126",
+      "torch-geometric": "2.7.0",
+      "rdkit": "2024.9.6",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2"
+    }
+  },
+  "AFP": {
+    "architecture": {
+      "node_dim": 177,
+      "edge_dim": 30,
+      "hidden_dim": 64,
+      "graph_layers": 3,
+      "graph_output": 64,
+      "attention_heads": 4,
+      "AFP_readout_timesteps": 2,
+      "dropout": 0.2,
+      "shared_AB_encoder": true,
+      "pooling": "mean for GT/GIN/GCN/GAT; native attentive readout for AFP",
+      "solvent_branch": [
+        2048,
+        128,
+        64
+      ],
+      "numeric_dim": 2,
+      "numeric_encoding": "train-only StandardScaler; direct concatenation",
+      "fusion_dim": 194,
+      "prediction_head": [
+        194,
+        64,
+        1
+      ]
+    },
+    "training": {
+      "loss": "MSE",
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "max_epochs": 500,
+      "patience": 50,
+      "min_delta": 0.0,
+      "target_standardized": false,
+      "selection": "lowest validation RMSE",
+      "deterministic_algorithms": "enabled, warn_only=True",
+      "seeds": {
+        "1": 43,
+        "2": 44,
+        "3": 45,
+        "4": 46,
+        "5": 47
+      }
+    },
+    "CPU_threads": 2,
+    "bond_features_used": true,
+    "versions": {
+      "torch": "2.7.1+cu126",
+      "torch-geometric": "2.7.0",
+      "rdkit": "2024.9.6",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2"
+    }
+  }
+}

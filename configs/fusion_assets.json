@@ -1,0 +1,107 @@
+{
+  "repository": "emadalibrahim/Fusion-Cycle",
+  "commit": "55d8ca577ac1cb5aeea2685523223bd5c9c19977",
+  "files": [
+    {
+      "path": "Fusion_Cycle.py",
+      "bytes": 33048,
+      "sha256": "02bd05fba7ce07825b2861b5250f814dee1457d2582583188d4c9f006ad81765"
+    },
+    {
+      "path": "Density/__init__.py",
+      "bytes": 46,
+      "sha256": "de33bf32b9b149e96f32657982510b414be81415c2b6f871a6e9982bc40940a9"
+    },
+    {
+      "path": "Density/QSPR.py",
+      "bytes": 8161,
+      "sha256": "b7d8f401141a75fc89fab3d6f7a69aace128687d31821afed0e08ebfd6fc5604"
+    },
+    {
+      "path": "Density/qspr_density_model.pkl",
+      "bytes": 583,
+      "sha256": "c011e72ebcb863d8aa8ae8eadf682e3188fef2582455902e77134d4b655132d3"
+    },
+    {
+      "path": "trained_models/MP/model_0.pt",
+      "bytes": 24255918,
+      "sha256": "42eb40e282f51d72b5d0a5dae6b89b66411227fdc493ed164cc9407ffdafdc9c"
+    },
+    {
+      "path": "trained_models/MP/model_1.pt",
+      "bytes": 24255918,
+      "sha256": "3d638d531f6f72135c1b0b60b2c8de25b1e7bff4c3d0fafe3553c1b86d4463c9"
+    },
+    {
+      "path": "trained_models/MP/model_2.pt",
+      "bytes": 24255918,
+      "sha256": "541e3a60e4650b009fa3756c3d9e904a3b249b3bc5a955b9410a6c800e3b9aa8"
+    },
+    {
+      "path": "trained_models/MP/model_3.pt",
+      "bytes": 24255918,
+      "sha256": "f1580da903e4a17e9422cc28f3793d05173df388a0208e95f65247e233b35e4b"
+    },
+    {
+      "path": "trained_models/MP/model_4.pt",
+      "bytes": 24255918,
+      "sha256": "2bbf8f0233c0d9235f52ff12b3c7f37fdb13d2f00d9d515f2e753162a9641361"
+    },
+    {
+      "path": "trained_models/dHfus/model_0.pt",
+      "bytes": 36607842,
+      "sha256": "1236268720b78b6fcaec6beafc45f7971ac2301ccd9318c5cdd716db2251d0d1"
+    },
+    {
+      "path": "trained_models/dHfus/model_1.pt",
+      "bytes": 36607842,
+      "sha256": "a47b835345e36e376301cbaba07d3e2c45b25b04827db3ba9c996d9682591f4d"
+    },
+    {
+      "path": "trained_models/dHfus/model_2.pt",
+      "bytes": 36607842,
+      "sha256": "93f884b09bd61b5504a38b6bdf63af8542f1673acfacfc0125e97d9289cadd9a"
+    },
+    {
+      "path": "trained_models/dHfus/model_3.pt",
+      "bytes": 36607842,
+      "sha256": "49f46a34ef79b3a4e3eec281b048272e0c95d78a83c4d1a47b33d96264e83e10"
+    },
+    {
+      "path": "trained_models/dHfus/model_4.pt",
+      "bytes": 36607842,
+      "sha256": "176aa7064f14bf51c7a53033dc29cb67a9dc4f78a6cb2d182ab1a6682e3e6050"
+    },
+    {
+      "path": "trained_models/gamma/model_final_0.pt",
+      "bytes": 2563682,
+      "sha256": "c2b2c83fbf9607d14ddd4a19e88e4b8ad2442689650017f07d99f4d51f498d75"
+    },
+    {
+      "path": "trained_models/gamma/model_final_1.pt",
+      "bytes": 2563682,
+      "sha256": "9944707b95bef63858418a82aabeabcd95dda212007bf439d1cd79c89e4a3c96"
+    },
+    {
+      "path": "trained_models/gamma/model_final_2.pt",
+      "bytes": 2563682,
+      "sha256": "4a946799342ef6c4bfc5b79192833628339cbc8e452d48f51579fde3ed2b7ec3"
+    },
+    {
+      "path": "trained_models/gamma/model_final_3.pt",
+      "bytes": 2564470,
+      "sha256": "fafa5abd2849521e8240d5587a0e097e651a9e870302f7c5ba927fc522950042"
+    },
+    {
+      "path": "trained_models/gamma/model_final_4.pt",
+      "bytes": 2564470,
+      "sha256": "dd5946ea97dfd5623b0f971923377d335c361177e20f21f709b622b3a550aae1"
+    }
+  ],
+  "configuration": {
+    "N_iteration": 10,
+    "Num_ensembles": 5,
+    "thresh": 0.99,
+    "mixture": false
+  }
+}

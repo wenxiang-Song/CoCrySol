@@ -1,0 +1,363 @@
+{
+  "release": "CoCrySol 1.0.0",
+  "prepared_at": "2026-11-30",
+  "checksum_algorithm": "SHA256",
+  "scope": "All delivered files except MANIFEST.json; runtime outputs are not included.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 288,
+      "sha256": "5abb9ee28770a48c938912eefe83e86b40fe3a63a9ee9dbe61f570bd20cdd0f9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 15342,
+      "sha256": "e54e6a761714118936cf19d6a9e264d143351ef6810a09042279d9965f221145"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1067,
+      "sha256": "54498c3786394ee5c71760406b5886af4fce7ac356c64137d05e40d581a0d284"
+    },
+    {
+      "path": "assets/figure1.png",
+      "bytes": 7041849,
+      "sha256": "a3ef9a31395e688286159fae42b88ec1a7faf9235a8f523ead076e253db7a021"
+    },
+    {
+      "path": "baselines/data_utils.py",
+      "bytes": 10155,
+      "sha256": "ed07a0819c5b07c05bdcc154bfa0b651f5daa9eb41ffa1ab5b067889f773128d"
+    },
+    {
+      "path": "baselines/models.py",
+      "bytes": 2805,
+      "sha256": "60ce2e11ee5538e085c37adf9daacb71b969a5718abd4a852254c702eed0d472"
+    },
+    {
+      "path": "baselines/reporting.py",
+      "bytes": 2939,
+      "sha256": "3aa56e0efacfeca5785c65713255ada2faef95ada7822a9b0fcac0d3bdca1a84"
+    },
+    {
+      "path": "baselines/run_gnn.py",
+      "bytes": 17246,
+      "sha256": "360733c7ad3f713ff21dc7374e35d229f63b542616c5a890acdbe23c7d972d28"
+    },
+    {
+      "path": "baselines/run_ml.py",
+      "bytes": 19925,
+      "sha256": "a9186d27ae5932d8874eb74273c2dab0d0da4dec614251acde6b23b6b6c06b78"
+    },
+    {
+      "path": "checkpoints/fold_1.pt",
+      "bytes": 5342134,
+      "sha256": "e46c906cfb36eddc0c8595cd6eac54b5b1afe1ee548e6003c7bd70cb91d93eb5"
+    },
+    {
+      "path": "checkpoints/fold_2.pt",
+      "bytes": 5342134,
+      "sha256": "a757ca320d809470b431015f2bde1709c9a126714691b2c47060e9a8b7200bfc"
+    },
+    {
+      "path": "checkpoints/fold_3.pt",
+      "bytes": 5342134,
+      "sha256": "c61cac6f0f18020520d56002c87a6484d7ea43038c55e7cb234870dec41c0f3d"
+    },
+    {
+      "path": "checkpoints/fold_4.pt",
+      "bytes": 5342134,
+      "sha256": "ecb771189cf45e5fc7bd2222cf798ff03e6789a0e7603834bfa2e2682f7ad688"
+    },
+    {
+      "path": "checkpoints/fold_5.pt",
+      "bytes": 5342134,
+      "sha256": "18bd7dc2e3cec53fe684dc33d8427498050f54ba667561a8a43b629e2a2d9a3d"
+    },
+    {
+      "path": "checkpoints/pretrained_afp.pt",
+      "bytes": 2569180,
+      "sha256": "611a73acc484dd9b1927d6de225eaa005392012754ead65e305acb1808152d6c"
+    },
+    {
+      "path": "checkpoints/provenance.json",
+      "bytes": 1584,
+      "sha256": "647f756475d747c989fa1d521f83936f6aa43a7915f7c611611e02096fbab293"
+    },
+    {
+      "path": "cocrysol/__init__.py",
+      "bytes": 71,
+      "sha256": "3480c794a980c5462a3d9c8ed753ad49760b7b934f6aac85f8606e48eadc3791"
+    },
+    {
+      "path": "cocrysol/base_model.py",
+      "bytes": 15601,
+      "sha256": "cb225c1b3504d5355959f7e6e11ad59127492aca9ea595e0db893e07a8e4aa46"
+    },
+    {
+      "path": "cocrysol/chemistry.py",
+      "bytes": 875,
+      "sha256": "5b845b0b71ce6f3d6c92a1612b7df951de1b7737afcb043b5067b9ea0968973b"
+    },
+    {
+      "path": "cocrysol/dataset.py",
+      "bytes": 7269,
+      "sha256": "65b15f7c48f5eb6dc9c0ac061cd957eac79316df73eba0e472adf2f707e342e3"
+    },
+    {
+      "path": "cocrysol/features.py",
+      "bytes": 11114,
+      "sha256": "26e23fb62c13a67156482e257b7adc856dfa9ca804afcbe6c8a1b6cb97b03b72"
+    },
+    {
+      "path": "cocrysol/fusion_cycle.py",
+      "bytes": 3480,
+      "sha256": "14bc990efa3dfdc1569b3f443ebf5d64de57ca40678625786d450ff6bc6e22cf"
+    },
+    {
+      "path": "cocrysol/fusion_worker.py",
+      "bytes": 2718,
+      "sha256": "bf192a63c21fc38c92c7d5942374dabefa325a317ffe30aa61c3135db76fc97b"
+    },
+    {
+      "path": "cocrysol/inference.py",
+      "bytes": 5574,
+      "sha256": "4f9e760bd55bea603180b13c99f056624bc257d87b17f0cc28e4049951c75d63"
+    },
+    {
+      "path": "cocrysol/model.py",
+      "bytes": 4257,
+      "sha256": "46200ddbb82ebff7b5c0667eb927fa9c6e4357be65340028646e0489989ae05d"
+    },
+    {
+      "path": "cocrysol/paths.py",
+      "bytes": 424,
+      "sha256": "d3017035a5326b81c433ea8ef3ca3414bc95cfacf0f02415c3bd29f4b7d62a44"
+    },
+    {
+      "path": "cocrysol/preparation.py",
+      "bytes": 5708,
+      "sha256": "a1383d9030185107a48dc5e9301eecbf00a5fdcb322e150832b67a0d210a49df"
+    },
+    {
+      "path": "cocrysol/pretrain_data.py",
+      "bytes": 6328,
+      "sha256": "9cc52ee18d708af5e6fb2e7926d33d45b9ab09a4d54aea2c55dbc26bd08ab975"
+    },
+    {
+      "path": "cocrysol/pretraining.py",
+      "bytes": 19708,
+      "sha256": "2542ea284dd5608626a9a8a16be37960be8ffab56a9d4072cffc79195f768cf4"
+    },
+    {
+      "path": "cocrysol/pretraining_inputs.py",
+      "bytes": 4779,
+      "sha256": "a75497f096098649b5f4474751124d46dba18d98f43083cb3afcafab9424c2e6"
+    },
+    {
+      "path": "cocrysol/pretraining_model.py",
+      "bytes": 6671,
+      "sha256": "580552371a1ca980ede64dbe6888b9297314e23ed8b73b6df1dc9544ec872dc2"
+    },
+    {
+      "path": "cocrysol/runtime.py",
+      "bytes": 4159,
+      "sha256": "f008144540619c748054d4cd848e4e0a653ccca17ee859f2437e5e9f720f7cef"
+    },
+    {
+      "path": "cocrysol/training.py",
+      "bytes": 16009,
+      "sha256": "cca1a249e840c3940ba4122a10eff87cb1384ee41f3fb704521d73f4aeb9175d"
+    },
+    {
+      "path": "configs/baselines.json",
+      "bytes": 11858,
+      "sha256": "5226bd43fe3ca473540cf94f0697cf4df96e14c55b71a6af0ea82a6c50031c53"
+    },
+    {
+      "path": "configs/cocrysol.json",
+      "bytes": 772,
+      "sha256": "7d1933b6b1566119febc298227c347b7e287eee042b1f27a1c5a856d17a7a15d"
+    },
+    {
+      "path": "configs/fusion_assets.json",
+      "bytes": 3413,
+      "sha256": "492dd0e9162846631cc7e48f9998b279cbe12a09e4c6eeff523ae12e01f434e3"
+    },
+    {
+      "path": "configs/pretraining.json",
+      "bytes": 514,
+      "sha256": "2cd847d7778777a5463202740d7ac0c8f3e0de98694d07496e622969bbd97a13"
+    },
+    {
+      "path": "configs/pretraining_data.json",
+      "bytes": 429,
+      "sha256": "787d7768c9452dc9c51d5635c5eb54a539ff3b151e449e0dff541c3edadcb9b5"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 3978,
+      "sha256": "2197f32dd269633910e3c40b5109b5d83a31cffcd7fbfbdf9f9ba005a41af989"
+    },
+    {
+      "path": "data/cocrystal_dataset.csv",
+      "bytes": 282964,
+      "sha256": "5a7e4a799a881f0e3d19c1de073989ebd416052cf8c6393b1bdd1847f040785a"
+    },
+    {
+      "path": "data/external_validation.csv",
+      "bytes": 19597,
+      "sha256": "905f710d7d6115e4c46505b53e602bfbf0ba9a584ed9c1dc8e82f6973ffb220e"
+    },
+    {
+      "path": "data/manifest.json",
+      "bytes": 1651,
+      "sha256": "b57670a73450e6e30ef194f7d3c2355c4267fd59317978ceb3ee14f995e2ca05"
+    },
+    {
+      "path": "data/splits/API/fold_1.csv",
+      "bytes": 162834,
+      "sha256": "8a528456c220f22214e4d069e895bdaa7928ac7f11a17b5d3296748639d6075b"
+    },
+    {
+      "path": "data/splits/API/fold_2.csv",
+      "bytes": 162836,
+      "sha256": "b4d7d9fede8526350fad65b407ee889f2127f888713013bfc5ee9a162467f019"
+    },
+    {
+      "path": "data/splits/API/fold_3.csv",
+      "bytes": 162836,
+      "sha256": "4a273a477ceff3bb68f3e3b323d6410e8a441a5cd419a5226d3f7ee34adccae7"
+    },
+    {
+      "path": "data/splits/API/fold_4.csv",
+      "bytes": 162836,
+      "sha256": "ef7438844e5ed9579a0e60a40d6336c494c993613666441a50c332bc7bc88b76"
+    },
+    {
+      "path": "data/splits/API/fold_5.csv",
+      "bytes": 162836,
+      "sha256": "4b475e8def3176340a179d011699e620469112e8f241cd62483f57d584e80d6b"
+    },
+    {
+      "path": "data/splits/random/fold_1.csv",
+      "bytes": 162834,
+      "sha256": "acedcc6361e4122d2870df1f85fe1a7de2864058f46bf57636bcbe6d0efa0e64"
+    },
+    {
+      "path": "data/splits/random/fold_2.csv",
+      "bytes": 162836,
+      "sha256": "d2a920d5eb94b416b801c06732199ba05786894586cb5744c3cf4c56dc792c09"
+    },
+    {
+      "path": "data/splits/random/fold_3.csv",
+      "bytes": 162836,
+      "sha256": "98d2b680b957023b62b952b7d6b4ae91e5fd661bd139339bba1c9a44b083aecf"
+    },
+    {
+      "path": "data/splits/random/fold_4.csv",
+      "bytes": 162836,
+      "sha256": "96a0e26c4b881ea17859b83efe6f52522642292e501cbca20dc225d066c89249"
+    },
+    {
+      "path": "data/splits/random/fold_5.csv",
+      "bytes": 162836,
+      "sha256": "3a2326c227c65d9c6e447fd127baec159930a162fc2fbc8747b668059d01862d"
+    },
+    {
+      "path": "environments/baselines-ml.yml",
+      "bytes": 278,
+      "sha256": "b3148e35d5857fc62a178fa0704041f84c8aa06b0fe694a4fc63b088df3ba254"
+    },
+    {
+      "path": "environments/cocrysol.yml",
+      "bytes": 307,
+      "sha256": "207ed8fe24d219effe758bff92d89d28822801e2e6d4b3c0bfb5bd96b71b7fb1"
+    },
+    {
+      "path": "environments/fusioncycle.yml",
+      "bytes": 304,
+      "sha256": "6caca8ab7a61fa663a10751cea930a2e42894deabae4823d21cc113b234d60ee"
+    },
+    {
+      "path": "environments/requirements-baselines-ml.txt",
+      "bytes": 123,
+      "sha256": "581be2057034a87b247ceafd1c6e520cd76a6f99679afb033f4f72d9a7affbe9"
+    },
+    {
+      "path": "environments/requirements-cocrysol.txt",
+      "bytes": 134,
+      "sha256": "f59abbc71848f6ccbeada1ad4578d82d008aec951a30ea63e9203144d7515b39"
+    },
+    {
+      "path": "environments/requirements-fusioncycle.txt",
+      "bytes": 124,
+      "sha256": "46278ce2569c9f1dac634b05acef0b0201e9272feb3a8bb70a95a57966821773"
+    },
+    {
+      "path": "examples/input.csv",
+      "bytes": 464,
+      "sha256": "229ae954812bab75023d15f7e84057053cd4f35c9df6dffcc7cda64ab115367c"
+    },
+    {
+      "path": "explain.py",
+      "bytes": 2947,
+      "sha256": "1ead28b5272fcec028055425fe90af1d9153618188ea79b1cecd498d2abf533d"
+    },
+    {
+      "path": "predict.py",
+      "bytes": 2371,
+      "sha256": "2ff72c8aa5b155cf727961c5fd587328da0c6513cacc1e1803cd1ba4fc1b02ae"
+    },
+    {
+      "path": "pretrain.py",
+      "bytes": 1034,
+      "sha256": "7a14ae719edd06d673cbe3419c208d3067a98e2660bb74f181846892d95788ef"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 386,
+      "sha256": "58ac01d4856c2457a8dddb50c217ec53263fddf7880c3cb69debac45e8b81672"
+    },
+    {
+      "path": "scripts/clean_pretraining_data.py",
+      "bytes": 2012,
+      "sha256": "e8c1ddbe52c35e52e6220100f0dfb9d1402a07c8c7f477edee9d31ad55e12453"
+    },
+    {
+      "path": "scripts/download_pretraining_data.py",
+      "bytes": 1118,
+      "sha256": "58abca907298a30396aa386379e000eb61a8812133678dd87be7e236b8821178"
+    },
+    {
+      "path": "scripts/prepare_features.py",
+      "bytes": 404,
+      "sha256": "e2d595400537f81d0aa43d2fc2a97d2c006994763efa9cc5206a664deb0bfba6"
+    },
+    {
+      "path": "scripts/setup_fusion.py",
+      "bytes": 2491,
+      "sha256": "5eb87679438a707c2c3b832c45ab51742342c500b9856665a17d9f9d332b9e38"
+    },
+    {
+      "path": "tests/check_release.py",
+      "bytes": 2196,
+      "sha256": "0d3829ed13ee8121e2b1d86d9c214c0c0c8c969508136d70fb91d32025c85b26"
+    },
+    {
+      "path": "tests/fixtures/expected_external.csv",
+      "bytes": 6763,
+      "sha256": "20fb56985349951d1871671d2073484939b4d425341d6e73267eae667e2993d0"
+    },
+    {
+      "path": "tests/fixtures/external_inputs.csv",
+      "bytes": 3805,
+      "sha256": "921998645c8cff4e7314d44e1da8a123c5181238203afec65fff342ac632ad9c"
+    },
+    {
+      "path": "train.py",
+      "bytes": 4054,
+      "sha256": "5e2060a718c7b9a2695b02faf07c0ed63f040190ff62b10a7e5d74b1bf9794bc"
+    }
+  ]
+}

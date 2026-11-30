@@ -1,0 +1,15 @@
+name: cocrysol-ml
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - pandas==2.2.3
+      - scipy==1.15.3
+      - scikit-learn==1.7.2
+      - rdkit==2024.9.6
+      - lightgbm==4.6.0
+      - xgboost==3.0.5
+      - joblib==1.5.2

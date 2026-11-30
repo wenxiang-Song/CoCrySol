@@ -1,0 +1,38 @@
+{
+  "model": "final CoCrySol P0",
+  "training_split": "API",
+  "AFP_frozen": true,
+  "folds": [
+    {
+      "fold": 1,
+      "original_checkpoint_sha256": "de67c26371acabea1e00cba4c53aa143544a300701721766f41cc4c13a577ffb",
+      "released_checkpoint_sha256": "e46c906cfb36eddc0c8595cd6eac54b5b1afe1ee548e6003c7bd70cb91d93eb5",
+      "tensor_values_unchanged": true
+    },
+    {
+      "fold": 2,
+      "original_checkpoint_sha256": "ff212fd02ad5a1af8776fd1ec33ff5142182c842b1f12dbaec77712c4d9a2936",
+      "released_checkpoint_sha256": "a757ca320d809470b431015f2bde1709c9a126714691b2c47060e9a8b7200bfc",
+      "tensor_values_unchanged": true
+    },
+    {
+      "fold": 3,
+      "original_checkpoint_sha256": "07609d0893bdff60b7ef57c4511b3f0dbea428cdb00d524f010d6bed5c3a2a37",
+      "released_checkpoint_sha256": "c61cac6f0f18020520d56002c87a6484d7ea43038c55e7cb234870dec41c0f3d",
+      "tensor_values_unchanged": true
+    },
+    {
+      "fold": 4,
+      "original_checkpoint_sha256": "eb1da6ba22233d1dfd248e9845c6ed36d74033f31f19744b553b00a890c0d7dc",
+      "released_checkpoint_sha256": "ecb771189cf45e5fc7bd2222cf798ff03e6789a0e7603834bfa2e2682f7ad688",
+      "tensor_values_unchanged": true
+    },
+    {
+      "fold": 5,
+      "original_checkpoint_sha256": "f27233197005fc7f502b3250a371eac37e8dd1d24623b6a50b30346dc8f3f714",
+      "released_checkpoint_sha256": "18bd7dc2e3cec53fe684dc33d8427498050f54ba667561a8a43b629e2a2d9a3d",
+      "tensor_values_unchanged": true
+    }
+  ],
+  "metadata_note": "Historical machine paths removed; all model tensors and saved scalers preserved."
+}
